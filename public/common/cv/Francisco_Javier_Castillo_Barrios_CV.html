@@ -1,236 +1,135 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV - Francisco Javier Castillo Barrios</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 20px;
-            background-color: #f5f5f5;
-        }
-        .container {
-            background-color: white;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
-        h1 {
-            color: #6c3eff;
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        h2 {
-            color: #6c3eff;
-            margin-top: 30px;
-        }
-        .info-row {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            margin-bottom: 15px;
-        }
-        .info-item {
-            margin-bottom: 10px;
-            flex-basis: 48%;
-        }
-        .label {
-            font-weight: bold;
-        }
-        .divider {
-            border-top: 1px solid #ddd;
-            margin: 20px 0;
-        }
-        .skill-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 15px;
-        }
-        .skill-tag {
-            background-color: #4CAF50;
-            color: white;
-            padding: 5px 15px;
-            border-radius: 5px;
-            display: inline-block;
-            white-space: nowrap;
-            height: 20px;
-            line-height: 20px;
-        }
-        ul {
-            padding-left: 20px;
-        }
-        li {
-            margin-bottom: 10px;
-        }
-        a {
-            color: blue;
-            text-decoration: underline;
-        }
-        .skill-category {
-            margin-bottom: 15px;
-        }
-        .skill-category-title {
-            font-weight: bold;
-            margin-bottom: 8px;
-        }
-    </style>
+<meta charset="UTF-8">
+<title>CV - Francisco Javier Castillo Barrios</title>
+<style>
+  @page { size: A4; margin: 11mm 13mm 11mm 13mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #222; font-size: 9.9pt; line-height: 1.36; margin: 0; }
+  h1 { color: #4b2bd6; font-size: 21pt; margin: 0 0 2px; letter-spacing: .3px; }
+  .role { font-size: 11.5pt; font-weight: 600; color: #444; margin-bottom: 8px; }
+  .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 18px; font-size: 9.6pt; border-bottom: 2px solid #4b2bd6; padding-bottom: 8px; }
+  .label { font-weight: 700; }
+  h2 { color: #4b2bd6; font-size: 12pt; text-transform: uppercase; letter-spacing: .6px; margin: 11px 0 5px; border-bottom: 1px solid #ddd; padding-bottom: 2px; }
+  p { margin: 0 0 6px; text-align: justify; }
+  .summary-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 6px 0 4px; }
+  .stat { background: #f3f0ff; border-left: 3px solid #4b2bd6; padding: 5px 8px; font-size: 9.3pt; }
+  .stat b { display: block; font-size: 11pt; color: #4b2bd6; }
+  .job { margin-bottom: 9px; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-head .company { font-weight: 700; font-size: 10.8pt; }
+  .job-head .dates { font-size: 9.4pt; color: #555; white-space: nowrap; }
+  .job .title { font-style: italic; color: #4b2bd6; margin-bottom: 2px; }
+  ul { margin: 2px 0 0; padding-left: 17px; }
+  li { margin-bottom: 2px; }
+  .stack { font-size: 9.2pt; color: #555; margin-top: 2px; }
+  .skills { display: grid; grid-template-columns: 170px 1fr; gap: 4px 10px; font-size: 9.6pt; }
+  .skills .cat { font-weight: 700; }
+  .edu li, .refs li { margin-bottom: 1px; }
+</style>
 </head>
 <body>
-    <div class="container">
-        <h1>Francisco Javier Castillo Barrios</h1>
-        
-        <div class="info-row">
-            <div class="info-item">
-                <span class="label">Edad:</span> 32 años
-            </div>
-            <div class="info-item">
-                <span class="label">Dirección:</span> Carrera 12D #72-18, Trr 56, Apto 1449, 
-                Portal de los Manantiales, Soledad, Atlántico
-            </div>
-        </div>
-        
-        <div class="info-row">
-            <div class="info-item">
-                <span class="label">Teléfono:</span> 3004330873
-            </div>
-            <div class="info-item">
-                <span class="label">Email:</span> javier_castillo_15@hotmail.es
-            </div>
-        </div>
-        
-        <div class="info-row">
-            <div class="info-item">
-                <span class="label">Profesión:</span> DevOps Engineer / Ingeniero de Software Full Stack
-            </div>
-        </div>
-        
-        <div class="divider"></div>
-        
-        <h2>Perfil Profesional</h2>
-        <p>
-            Ingeniero de Sistemas enfocado en DevOps, arquitectura en la nube y liderazgo técnico Full Stack. Experto en el diseño, implementación y gestión de infraestructuras cloud-native sobre AWS y Azure, con experiencia en migración, automatización y optimización de entornos productivos. Amplio dominio en desarrollo backend (Python, Django, FastAPI, PHP, Laravel, Java, Spring Boot, Node.js, Express.js) y frontend (JavaScript/TypeScript, React, React Native, Angular, Vue.js, Next.js, HTML5, CSS3, Bootstrap, Ionic). Especialista en arquitecturas modernas (microservicios, monorepos), CI/CD, contenedores Docker, gestión de equipos de desarrollo y despliegue de soluciones escalables en la nube. Experiencia en metodologías ágiles (Scrum), mentoría de desarrolladores, definición de estándares de código y liderazgo de proyectos DevOps. Familiarizado con herramientas como Git, Swagger, WebSockets, Celery y procesamiento asíncrono. Orientado a la innovación y mejora continua en ambientes cloud y DevOps.
-        </p>
-        
-        <div class="divider"></div>
-        
-        <h2>Formación Académica</h2>
-        <ul>
-            <li>2026: ESP. en Gestión de Tecnologías de la Información (Cursando) - CUN, Bogotá</li>
-            <li>2024: Ingeniería de Sistemas - CUN, Bogotá</li>
-            <li>2023: Cloud Computing - Google Actívate</li>
-            <li>2021: Tecnólogo Analista y Desarrollador de Sistemas - SENA, Barranquilla</li>
-            <li>2021: Técnico en Informática (Ofimática) - Fundación Carlos Slim, Bogotá</li>
-            <li>2021: Administrador de Bases de Datos - Fundación Carlos Slim, Bogotá</li>
-            <li>2021: Administrador de Servidores - Fundación Carlos Slim, Bogotá</li>
-        </ul>
-        
-        <div class="divider"></div>
-        
-        <h2>Portafolio Online</h2>
-        <p><span class="label">Enlace:</span> <a href="https://developer-portfolio-mu-smoky.vercel.app" target="_blank">Portafolio de Francisco Javier Castillo Barrios</a></p>
-        
-        <div class="divider"></div>
-        
-        <h2>Experiencia Laboral</h2>
-        
-        <div>
-            <h3>Grupo Formarte S.A.S. (Jun. 2025 – Actualidad)</h3>
-            <p><span class="label">Cargo:</span> DevOps Engineer (Prestación de servicios)</p>
-            <p><span class="label">Funciones:</span> Implementación y gestión de prácticas DevOps en entornos AWS, automatización de pipelines CI/CD, despliegue y administración de infraestructura cloud-native, optimización de procesos de desarrollo y operaciones, integración de herramientas de monitoreo y seguridad, soporte en migración de servicios a la nube y colaboración con equipos de desarrollo para la mejora continua de la plataforma tecnológica.</p>
-        </div>
-        <div>
-            <h3>Pivvot Consulting SAS (Dic. 2023 – Jun. 2025)</h3>
-            <p><span class="label">Cargo:</span> Líder Técnico Full Stack & DevOps Architect</p>
-            <p><span class="label">Funciones:</span> Liderazgo integral en proyectos full-stack y DevOps, gestionando equipos de desarrollo frontend y backend. Arquitectura y diseño de soluciones escalables en la nube (Azure y AWS), implementación de microservicios, monorepos y sistemas en tiempo real. Responsable de la definición y ejecución de pipelines CI/CD con Azure DevOps y AWS, automatización de despliegues, migración y optimización de infraestructuras cloud-native. Mentoría de desarrolladores, definición de estándares de código y liderazgo técnico en la adopción de mejores prácticas DevOps. Coordinación de proyectos ágiles bajo metodología Scrum y gestión de ambientes productivos en la nube.</p>
-        </div>
-        <div>
-            <h3>Infomedia Service SAS (Abr. 2022 – Jul. 2024)</h3>
-            <p><span class="label">Cargo:</span> Ingeniero de Investigación y Desarrollo / DevOps Engineer</p>
-            <p><span class="label">Funciones:</span> Desarrollo full-stack utilizando PHP 5.6, Laravel, JavaScript ES6, React, Vue 3, Python y Java con Spring Boot. Implementación y gestión de prácticas DevOps incluyendo: configuración y administración de contenedores Docker para ambientes de desarrollo y producción; implementación de pipelines CI/CD utilizando Azure DevOps para automatización de builds, tests y despliegues; gestión de control de versiones con Git en entornos colaborativos; administración de bases de datos SQLServer y PostgreSQL; monitoreo y optimización de aplicaciones en producción; automatización de procesos de deployment y configuración de infraestructura. Experiencia en integración y despliegue de soluciones en AWS. Trabajo bajo metodologías ágiles Scrum, con participación activa en la mejora continua de procesos de desarrollo y operaciones.</p>
-        </div>
-        <div>
-            <h3>Fundación Social GESAREY (Abr. 2018 – Ago. 2021)</h3>
-            <p><span class="label">Cargo:</span> Analista y Desarrollador de Sistemas</p>
-            <p><span class="label">Funciones:</span> Administrador de bases de datos lenguaje SQL, desarrollo en lenguajes de programación 
-            PHP, HTML5, CSS3, JavaScript, soporte técnico, mantenimiento preventivo y correctivo de equipos de 
-            cómputo y dispositivos tecnológicos, mantenimiento e instalación de redes, soporte mantenimiento y 
-            montaje de CCTV, Asesoramiento y gestionamiento de equipos tecnológicos, instalación y soporte en 
-            sistemas operativos (Windows, Linux y Android).</p>
-        </div>
-        
-        <div class="divider"></div>
-        
-        <h2>Habilidades y Tecnologías</h2>
-        <div class="skill-category">
-            <div class="skill-category-title">DevOps, Cloud & Arquitectura</div>
-            <div class="skill-tags">
-                <div class="skill-tag">AWS</div>
-                <div class="skill-tag">Azure DevOps</div>
-                <div class="skill-tag">Azure Cloud</div>
-                <div class="skill-tag">Docker</div>
-                <div class="skill-tag">CI/CD</div>
-                <div class="skill-tag">Git</div>
-                <div class="skill-tag">NGINX</div>
-                <div class="skill-tag">WebSockets</div>
-                <div class="skill-tag">Celery</div>
-                <div class="skill-tag">Scrum</div>
-                <div class="skill-tag">Swagger</div>
-                <div class="skill-tag">Postman</div>
-            </div>
-        </div>
-        <div class="skill-category">
-            <div class="skill-category-title">Tecnologías de desarrollo Backend</div>
-            <div class="skill-tags">
-                <div class="skill-tag">Python</div>
-                <div class="skill-tag">Django</div>
-                <div class="skill-tag">FastAPI</div>
-                <div class="skill-tag">PHP</div>
-                <div class="skill-tag">Laravel</div>
-                <div class="skill-tag">Java</div>
-                <div class="skill-tag">Spring Boot</div>
-                <div class="skill-tag">Node.js</div>
-                <div class="skill-tag">Express.js</div>
-                <div class="skill-tag">PostgreSQL</div>
-                <div class="skill-tag">MongoDB</div>
-                <div class="skill-tag">Redis</div>
-                <div class="skill-tag">MySQL</div>
-                <div class="skill-tag">SQL Server</div>
-            </div>
-        </div>
-        <div class="skill-category">
-            <div class="skill-category-title">Tecnologías de desarrollo Frontend</div>
-            <div class="skill-tags">
-                <div class="skill-tag">JavaScript ES6</div>
-                <div class="skill-tag">TypeScript</div>
-                <div class="skill-tag">React</div>
-                <div class="skill-tag">React Native</div>
-                <div class="skill-tag">Angular</div>
-                <div class="skill-tag">Vue 3</div>
-                <div class="skill-tag">Next.js</div>
-                <div class="skill-tag">HTML5</div>
-                <div class="skill-tag">CSS3</div>
-                <div class="skill-tag">Bootstrap</div>
-                <div class="skill-tag">Ionic</div>
-            </div>
-        </div>
-        
-        <div class="divider"></div>
-        
-        <h2>Referencias Laborales</h2>
-        <ul>
-            <li>Alfonso Rafael Atencio Bustillo - Infomedia Service SAS - Tel: 301-693-0031</li>
-            <li>Argenedis Alvarez Cueto - Thomas Greg & Son SAS - Tel: 304-643-4315</li>
-        </ul>
-        
-        <div class="divider"></div>
-        
-        <h2>Idiomas</h2>
-        <p><span class="label">Español:</span> Nativo &nbsp;&nbsp;&nbsp; <span class="label">Inglés:</span> Nivel A1 (finalizado) - Cursando A2</p>
-    </div>
+
+<h1>Francisco Javier Castillo Barrios</h1>
+<div class="role">Ingeniero de Sistemas · Líder Técnico Full Stack &amp; DevOps / Cloud Architect</div>
+<div class="contact">
+  <div><span class="label">Edad:</span> 34 años</div>
+  <div><span class="label">Residencia:</span> Medellín, Antioquia - Colombia</div>
+  <div><span class="label">Teléfono:</span> 300 433 0873</div>
+  <div><span class="label">Email:</span> javier_castillo_15@hotmail.es</div>
+  <div><span class="label">Portafolio:</span> <a href="https://developer-portfolio-mu-smoky.vercel.app">developer-portfolio-mu-smoky.vercel.app</a></div>
+  <div><span class="label">Idiomas:</span> Español nativo · Inglés A1 (cursando A2)</div>
+</div>
+
+<h2>Perfil Profesional</h2>
+<p>Ingeniero de Sistemas con más de 8 años de experiencia en tecnología: cerca de 3 años y medio como desarrollador y más de 4 años en roles de liderazgo técnico, a cargo de células de desarrollo, arquitectura de soluciones y operación DevOps. Diseño, construyo y opero plataformas cloud-native sobre Azure, AWS y GCP y sobre clústeres Kubernetes on-premise. Cubro el ciclo completo: modelado de datos, backend, frontend, CI/CD con calidad de código asegurada, despliegue a producción y soporte post-producción.</p>
+<p>He liderado equipos multidisciplinarios bajo Scrum, definido estándares de código, ramas y revisión de pull requests, y he llevado a producción soluciones con inteligencia artificial (asistentes conversacionales con RAG, agentes y copilotos) integradas con Microsoft Teams, Entra ID y herramientas ITSM.</p>
+<div class="summary-stats">
+  <div class="stat"><b>+8 años</b>en desarrollo y tecnología</div>
+  <div class="stat"><b>+4 años</b>como líder técnico</div>
+  <div class="stat"><b>Azure · AWS · GCP</b>Kubernetes y CI/CD</div>
+</div>
+
+<h2>Experiencia Laboral</h2>
+
+<div class="job">
+  <div class="job-head"><span class="company">E-Global S.A.</span><span class="dates">May. 2026 – Nov. 2026</span></div>
+  <div class="title">Líder de Servicios Smart OPS</div>
+  <ul>
+    <li>Liderazgo del área Smart OPS: equipo de desarrollo y QA, planeación por sprints, seguimiento de work items y horas en Azure DevOps, onboarding de nuevos integrantes y reporte de valor del área a la dirección.</li>
+    <li>Gobierno de Azure DevOps: políticas de ramas y pull requests (revisores, vinculación de work items, build validation), revisión y aseguramiento de calidad de código, compuertas de pruebas y análisis SAST/DAST.</li>
+    <li>Arquitectura y desarrollo de NOVA, asistente de mesa de ayuda con IA multi-tenant: API FastAPI + SQLAlchemy/Alembic, bot de Microsoft Teams en NestJS, consola Angular 19 (micro-frontends), PostgreSQL + pgvector (RAG), RabbitMQ, autenticación MSAL / Entra ID e integración con GLPI.</li>
+    <li>Pipelines CI/CD en Azure Pipelines hacia clústeres Kubernetes on-premise (registry privado, manifiestos, despliegues por ambiente dev/test/prod) y despliegue productivo en GCP para cliente del sector público, incluyendo modalidad offline.</li>
+    <li>Soporte a proyectos de la compañía (portal corporativo, mesa de ayuda, cliente del sector financiero): diagnóstico de CI/CD, migraciones de base de datos versionadas (Alembic, Flyway) y atención de incidentes de infraestructura.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><span class="company">Grupo Formarte S.A.S.</span><span class="dates">Nov. 2025 – Nov. 2026</span></div>
+  <div class="title">DevOps Engineer (prestación de servicios)</div>
+  <ul>
+    <li>Administración de la infraestructura AWS (EC2, S3, SES, Security Groups): servidores web Nginx/PHP, bases de datos MariaDB y MongoDB, y contenedores Docker.</li>
+    <li>Implementación de un clúster Kubernetes (k3s) con balanceo de carga y TLS, y despliegue de plataformas internas (Appsmith, n8n, GLPI).</li>
+    <li>Automatización de despliegues, integraciones con plataformas académicas (Q10) y respuesta a incidentes de seguridad en Microsoft 365.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><span class="company">Pivvot Consulting S.A.S.</span><span class="dates">Feb. 2025 – Jul. 2026</span></div>
+  <div class="title">Líder Técnico Full Stack &amp; DevOps Architect</div>
+  <ul>
+    <li>Liderazgo del área de TI y del personal técnico; definición de arquitectura para nuevos proyectos y enlace con clientes para requisitos y entregables.</li>
+    <li>Arquitectura y desarrollo de Flotu (plataforma de movilidad con modelo de ofertas): backend Django/DRF + Celery + WebSockets, panel administrativo Angular, apps móviles Expo/React Native publicadas en Google Play y App Store, y copiloto con IA.</li>
+    <li>CI/CD con GitHub Actions (runners self-hosted) hacia servidores VPS de pre-producción y producción; backups automatizados con pruebas de restauración y monitoreo.</li>
+    <li>Integraciones con pasarelas de pago (Wompi), mensajería (Twilio/WhatsApp, ZeptoMail), Firebase, HubSpot y Google Sign-In. Mentoría de desarrolladores y estándares de código.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><span class="company">Infomedia Service S.A.</span><span class="dates">Abr. 2022 – Jul. 2024</span></div>
+  <div class="title">Ingeniero de Investigación y Desarrollo · Líder de células de desarrollo</div>
+  <ul>
+    <li>Ingresé como desarrollador y, por desempeño, asumí el liderazgo de células de desarrollo y la gestión de proyectos.</li>
+    <li>Desarrollo full stack con PHP/Laravel, JavaScript, React, Vue 3, Python y Java/Spring Boot; bases de datos SQL Server y PostgreSQL.</li>
+    <li>Contenedores Docker, pipelines CI/CD en Azure DevOps (build, pruebas y despliegue), control de versiones con Git y despliegues en AWS bajo Scrum.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><span class="company">Fundación Social GESAREY</span><span class="dates">Abr. 2018 – Ago. 2021</span></div>
+  <div class="title">Analista y Desarrollador de Sistemas (ingreso como practicante SENA)</div>
+  <ul>
+    <li>Desarrollo web con PHP, HTML5, CSS3 y JavaScript; administración de bases de datos SQL.</li>
+    <li>Soporte técnico, redes, CCTV y sistemas operativos Windows, Linux y Android.</li>
+  </ul>
+</div>
+
+<h2>Habilidades y Tecnologías</h2>
+<div class="skills">
+  <div class="cat">Microsoft Azure</div><div>Azure DevOps (Repos, Pipelines, Boards), App Service, API Management, Front Door, Entra ID, Azure AD B2C, Azure SQL Database</div>
+  <div class="cat">Cloud &amp; DevOps</div><div>AWS (EC2, S3, SES), GCP, Kubernetes / k3s, Docker, GitHub Actions, CI/CD, NGINX, Linux, monitoreo y backups</div>
+  <div class="cat">Backend</div><div>Python (FastAPI, Django/DRF, Celery), Node.js (NestJS, Express), PHP/Laravel, Java/Spring Boot, .NET (nivel básico), RabbitMQ, WebSockets, Swagger</div>
+  <div class="cat">Frontend y móvil</div><div>Angular (14 a 21, micro-frontends), TypeScript, React, React Native/Expo, Vue 3, Next.js, Ionic, HTML5, CSS3</div>
+  <div class="cat">Bases de datos</div><div>SQL Server, Azure SQL, PostgreSQL (pgvector), MySQL/MariaDB, MongoDB, Redis · modelado de datos, índices, concurrencia y migraciones versionadas</div>
+  <div class="cat">Inteligencia artificial</div><div>RAG, bases vectoriales (pgvector, Qdrant), agentes y asistentes con LLM, bots para Microsoft Teams</div>
+  <div class="cat">Gestión y calidad</div><div>Scrum, liderazgo de equipos, revisión de código y pull requests, SAST/DAST, ITSM (GLPI), SAP (nociones)</div>
+</div>
+
+<h2>Formación Académica</h2>
+<ul class="edu">
+  <li><b>2026:</b> Especialización en Gestión de Tecnologías de la Información (en curso, etapa final) - CUN</li>
+  <li><b>2024:</b> Ingeniería de Sistemas - CUN</li>
+  <li><b>2023:</b> Cloud Computing - Google Actívate</li>
+  <li><b>2021:</b> Tecnólogo en Análisis y Desarrollo de Sistemas de Información - SENA</li>
+  <li><b>2021:</b> Técnico en Informática, Administrador de Bases de Datos y Administrador de Servidores - Fundación Carlos Slim</li>
+</ul>
+
+<h2>Referencias Laborales</h2>
+<ul class="refs">
+  <li>Alfonso Rafael Atencio Bustillo - Infomedia Service S.A. - Tel: 301 693 0031</li>
+  <li>Argenedis Alvarez Cueto - Thomas Greg &amp; Son SAS - Tel: 304 643 4315</li>
+</ul>
+
 </body>
 </html>

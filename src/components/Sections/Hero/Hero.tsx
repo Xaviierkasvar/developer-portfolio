@@ -71,7 +71,7 @@ const Hero = () => {
                             maxWidth: '570px',
                             fontWeight: '300'
                         }}>
-                           Hola, soy Francisco Javier Castillo Barrios. DevOps Engineer e Ingeniero de Sistemas especializado en desarrollo Full Stack y arquitectura cloud-native. Experto en AWS, Azure, automatización CI/CD, Docker y gestión de infraestructuras en la nube. Amplia experiencia en Python (Django, FastAPI), PHP (Laravel), JavaScript/TypeScript (React, React Native, Angular, Vue.js, Next.js), con dominio de bases de datos relacionales y NoSQL. Especialista en liderazgo técnico, arquitecturas modernas y despliegue de soluciones escalables.
+                           Hola, soy Francisco Javier Castillo Barrios. Ingeniero de Sistemas y Líder Técnico Full Stack & DevOps con más de 8 años en tecnología y más de 4 liderando equipos. Diseño y opero plataformas cloud-native en Azure, AWS y GCP y en clústeres Kubernetes, con CI/CD en Azure DevOps y GitHub Actions. Desarrollo con Python (FastAPI, Django), Node.js (NestJS), Angular, React y React Native, sobre SQL Server, PostgreSQL y MongoDB, y llevo a producción soluciones con inteligencia artificial (RAG, bots para Microsoft Teams).
                         </Typography>
 
                         <Box

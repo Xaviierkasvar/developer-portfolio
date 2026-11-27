@@ -15,6 +15,7 @@ const TechTools: React.FC<TechToolsProps> = ({ iconsArray }) => {
     { title: "HTML", svg: "/icons/html.svg" },
     { title: "CSS", svg: "/icons/css.svg" },
     { title: "JavaScript ES6", svg: "/icons/javascript.svg" },
+    { title: "TypeScript", svg: "/icons/typescript.svg" },
     { title: "Vue 3", svg: "/icons/vue.svg" },
     { title: "React", svg: "/icons/react.svg" },
     { title: "React Native", svg: "/icons/reactnative.svg" },
@@ -34,6 +35,7 @@ const TechTools: React.FC<TechToolsProps> = ({ iconsArray }) => {
     { title: "Spring Boot", svg: "/icons/spring.svg" },
     { title: "Node.js", svg: "/icons/nodejs.svg" },
     { title: "Express.js", svg: "/icons/express.svg" },
+    { title: "NestJS", svg: "/icons/nestjs.svg" },
     { title: "SQL Server", svg: "/icons/sqlserver.svg" },
     { title: "PostgreSQL", svg: "/icons/postgresql.svg" },
     { title: "MySQL", svg: "/icons/mysql.svg" },
@@ -49,7 +51,10 @@ const TechTools: React.FC<TechToolsProps> = ({ iconsArray }) => {
     { title: "Postman", svg: "/icons/postman.svg" },
     { title: "NGINX", svg: "/icons/nginx.svg" },
     { title: "Ngrok", svg: "/icons/ngrok.svg" },
-    { title: "AWS", svg: "/icons/aws.svg" }
+    { title: "AWS", svg: "/icons/aws.svg" },
+    { title: "Google Cloud", svg: "/icons/gcp.svg" },
+    { title: "Kubernetes", svg: "/icons/kubernetes.svg" },
+    { title: "GitHub Actions", svg: "/icons/githubactions.svg" }
   ];
 
   // Puedes usar la prop iconsArray para sobrescribir o complementar los arrays

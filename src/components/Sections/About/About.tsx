@@ -104,7 +104,7 @@ const About = () => {
                                 textAlign: 'justify',
                             }}
                         >
-                            Ingeniero de Sistemas especializado en desarrollo de software y aplicaciones web, con sólida experiencia como DevOps Engineer y programador Full Stack. Mi experiencia abarca tecnologías de backend como Python (Django, FastAPI), PHP (Laravel), Java (Spring Boot), Node.js (Express.js), y frontend con JavaScript/TypeScript (React, React Native, Angular, Vue.js, Next.js). He desplegado arquitecturas cloud-native en AWS y Azure, implementando soluciones escalables con Docker, CI/CD y bases de datos relacionales y NoSQL.
+                            Ingeniero de Sistemas con más de 8 años en tecnología: cerca de 3 años y medio como desarrollador y más de 4 en liderazgo técnico de células de desarrollo, arquitectura de soluciones y operación DevOps. Trabajo con Python (FastAPI, Django), Node.js (NestJS, Express), PHP (Laravel) y Java (Spring Boot) en el backend, y con Angular, React, React Native, Vue y Next.js en el frontend. Despliego en Azure, AWS y GCP, en Kubernetes y con Docker, sobre SQL Server, Azure SQL, PostgreSQL, MongoDB y Redis.
                         </Typography>
 
                         <Typography
@@ -119,7 +119,7 @@ const About = () => {
                                 py: '.5em'
                             }}
                         >
-                            Recientemente me desempeñé como Líder Técnico Full Stack & DevOps Architect en Pivvot Consulting SAS, donde lideré equipos de desarrollo en proyectos full-stack de alta complejidad, implementando arquitecturas modernas (microservicios, tiempo real), gestionando pipelines CI/CD con Azure DevOps, y desplegando soluciones cloud-native. Dirigí el desarrollo de 4 plataformas principales: QuickGrowth (SaaS con IA - GPT-4), MAPOH (gestión educativa), Flotu (movilidad compartida) y FOM (operaciones de campo).
+                            Recientemente fui Líder de Servicios Smart OPS en E-Global (2026), a cargo del equipo de desarrollo y QA, del gobierno de Azure DevOps (políticas de ramas, revisión de PRs, SAST/DAST) y de la arquitectura de NOVA, un asistente de mesa de ayuda con IA multi-tenant (FastAPI, bot de Teams en NestJS, Angular, PostgreSQL + pgvector, Entra ID), desplegado con Azure Pipelines en Kubernetes y en GCP. En paralelo fui DevOps Engineer en Grupo Formarte (AWS, k3s, Docker). Antes, como Líder Técnico Full Stack & DevOps Architect en Pivvot Consulting (2025–2026), dirigí plataformas como Flotu (movilidad, apps en Google Play y App Store), QuickGrowth (SaaS con IA), MAPOH (gestión educativa) y FOM (operaciones de campo).
                         </Typography>
 
                         <Typography
@@ -133,7 +133,7 @@ const About = () => {
                                 textAlign: 'justify',
                             }}
                         >
-                            También cuento con experiencia como Ingeniero de I&D y DevOps Engineer en Infomedia Service SAS, implementando prácticas DevOps con Docker, Azure DevOps, y desarrollando con múltiples tecnologías. Además, trabajé en Fundación Social GESAREY desarrollando sistemas de gestión, backoffice y plataformas de comercio electrónico.
+                            En Infomedia Service ingresé como Ingeniero de I&D y, por desempeño, asumí el liderazgo de células de desarrollo y la gestión de proyectos, con Docker y CI/CD en Azure DevOps. Empecé como desarrollador en la Fundación Social GESAREY, construyendo sistemas de gestión, backoffice y comercio electrónico.
                         </Typography>
 
                         <Typography
@@ -149,7 +149,7 @@ const About = () => {
                         >
                             Estoy familiarizado con metodologías ágiles (Scrum)
                             <ReadMore>
-                                , y herramientas modernas como Azure DevOps, Docker, Git y Postman. Como profesional proactivo, ético y orientado a objetivos, estoy comprometido con la implementación de soluciones innovadoras en el ámbito tecnológico. Constantemente aprendo nuevas tecnologías y mejores prácticas para entregar software de alta calidad que satisfaga las necesidades de los clientes.
+                                , y herramientas modernas como Azure DevOps, GitHub Actions, Kubernetes, Docker y Git. Como profesional proactivo, ético y orientado a objetivos, estoy comprometido con la implementación de soluciones innovadoras en el ámbito tecnológico. Constantemente aprendo nuevas tecnologías y mejores prácticas para entregar software de alta calidad que satisfaga las necesidades de los clientes.
                             </ReadMore>
                         </Typography>
                     </Box>
