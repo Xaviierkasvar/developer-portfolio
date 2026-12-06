@@ -21,7 +21,7 @@ const Home : NextPage = ({projectsArray, iconsArray} : any) => {
 
     }, [])
     return (
-        <Layout desc={`Francisco Javier Castillo Barrios, Ingeniero de Sistemas y Líder Técnico Full Stack & DevOps con más de 8 años en tecnología y más de 4 liderando equipos. Arquitectura cloud en Azure, AWS y GCP, Kubernetes, CI/CD y soluciones con IA.`} title='Francisco Javier Castillo Barrios | Líder Técnico Full Stack & DevOps / Cloud Architect'>
+        <Layout desc={`Francisco Javier Castillo Barrios, Ingeniero de Sistemas y Líder Técnico Full Stack & DevOps con más de 8 años en tecnología y más de 4 liderando equipos. Microsoft Certified: Azure Administrator Associate (AZ-104). Arquitectura cloud en Azure, AWS y GCP, Kubernetes, CI/CD y soluciones con IA.`} title='Francisco Javier Castillo Barrios | Líder Técnico Full Stack & DevOps / Cloud Architect'>
 
             <Box
                 sx={{

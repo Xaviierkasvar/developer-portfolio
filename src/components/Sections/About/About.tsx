@@ -104,7 +104,7 @@ const About = () => {
                                 textAlign: 'justify',
                             }}
                         >
-                            Ingeniero de Sistemas con más de 8 años en tecnología: cerca de 3 años y medio como desarrollador y más de 4 en liderazgo técnico de células de desarrollo, arquitectura de soluciones y operación DevOps. Trabajo con Python (FastAPI, Django), Node.js (NestJS, Express), PHP (Laravel) y Java (Spring Boot) en el backend, y con Angular, React, React Native, Vue y Next.js en el frontend. Despliego en Azure, AWS y GCP, en Kubernetes y con Docker, sobre SQL Server, Azure SQL, PostgreSQL, MongoDB y Redis.
+                            Ingeniero de Sistemas con más de 8 años en tecnología: cerca de 3 años y medio como desarrollador y más de 4 en liderazgo técnico de células de desarrollo, arquitectura de soluciones y operación DevOps. Trabajo con Python (FastAPI, Django), Node.js (NestJS, Express), PHP (Laravel) y Java (Spring Boot) en el backend, y con Angular, React, React Native, Vue y Next.js en el frontend. Certificado Microsoft Azure Administrator Associate (AZ-104), despliego en Azure, AWS y GCP, en Kubernetes y con Docker, sobre SQL Server, Azure SQL, PostgreSQL, MongoDB y Redis.
                         </Typography>
 
                         <Typography
