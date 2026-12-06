@@ -117,7 +117,7 @@ function Footer() {
                         <Typography variant='h1' fontSize='1.4em' fontWeight='400'>Contacto</Typography>
                         <Box className='link' sx={styles}>
                             <a target='_blank' rel="noreferrer" href='https://github.com/Xaviierkasvar'>Github</a>
-                            <a target='_blank' rel="noreferrer" href='https://www.linkedin.com/in/francisco-javier-castillo-barrios-673004220/'>LinkedIn</a>
+                            <a target='_blank' rel="noreferrer" href='https://www.linkedin.com/in/francisco-javier-c-673004220/'>LinkedIn</a>
                             <Typography variant='h1' fontSize='1em'>javier_castillo_15@hotmail.es</Typography>
                             <Typography variant='h1' fontSize='1em'>Soledad - Atlántico, Colombia</Typography>
                             <Typography variant='h1' fontSize='1em'>+57 300-433-0873</Typography>

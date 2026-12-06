@@ -128,7 +128,7 @@ import {
         </Box>
         <Box 
           component="a"
-          href="https://www.linkedin.com/in/francisco-javier-castillo-barrios-673004220/"
+          href="https://www.linkedin.com/in/francisco-javier-c-673004220/"
           target="_blank"
           rel="noreferrer"
           sx={{ 

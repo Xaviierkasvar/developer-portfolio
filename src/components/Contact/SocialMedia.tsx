@@ -4,7 +4,7 @@ import SocialMediaIcon from './SocialMediaIcon';
 export const SocialMediaArray = [
     {
         title: 'LinkedIn',
-        href: 'https://www.linkedin.com/in/francisco-javier-castillo-barrios-673004220/',
+        href: 'https://www.linkedin.com/in/francisco-javier-c-673004220/',
         color: '#0e76a8',
         svg: 'https://www.svgrepo.com/show/138936/linkedin.svg'
     }, 
